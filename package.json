@@ -1,0 +1,12 @@
+{
+  "name": "kamigata",
+  "version": "0.1.0",
+  "description": "写真を外に出さずに、髪型を線と数字のオーダー票にする 1 ファイルの HTML",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "test": "node build.js && node --test tests/core.test.js tests/eval.test.js tests/html.test.js",
+    "eval": "node tests/run_eval.js"
+  }
+}

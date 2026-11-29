@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>kamigata hero</title>
+<!-- Source of assets/hero.png. Render: msedge --headless=new --hide-scrollbars --screenshot=hero.png --window-size=1280,640 hero.html -->
+<!-- Numbers: 5/5, 0.24cm come from docs/EVALUATION.md (node tests/run_eval.js). The person is a drawing, not a photo. -->
+<style>
+  :root { --paper:#fbf8f3; --ink:#24201c; --sub:#6b635b; --line:#e2dbd0; --accent:#c8501e; --keep:#8a2be2; --bang:#1f6fb2; --layer:#2f8f6b; }
+  html, body { margin:0; width:1280px; height:640px; background:var(--paper); overflow:hidden; font-family:"Noto Sans JP","Yu Gothic UI","Yu Gothic",sans-serif; color:var(--ink); }
+  .left { position:absolute; left:72px; top:62px; width:600px; }
+  .word { font-size:98px; font-weight:900; letter-spacing:-0.03em; line-height:1; white-space:nowrap; }
+  .word .m { color:var(--accent); }
+  .kana { margin-top:14px; font-size:19px; font-weight:700; color:var(--sub); letter-spacing:0.06em; }
+  .kana b { color:var(--accent); font-weight:900; }
+  .tag { margin-top:24px; font-size:37px; font-weight:900; line-height:1.38; white-space:nowrap; }
+  .sub { margin-top:14px; font-size:19px; color:var(--sub); line-height:1.6; white-space:nowrap; }
+  .stats { position:absolute; left:72px; top:470px; display:flex; gap:13px; }
+  .stat { width:182px; box-sizing:border-box; background:#fff; border:2px solid var(--ink); border-radius:12px; padding:12px 14px 13px; box-shadow:5px 5px 0 var(--line); }
+  .stat .n { font-size:34px; font-weight:900; line-height:1.1; letter-spacing:-0.01em; }
+  .stat .l { margin-top:6px; font-size:13px; font-weight:700; color:var(--sub); line-height:1.45; white-space:nowrap; }
+  .card { position:absolute; right:64px; top:52px; width:500px; height:520px; box-sizing:border-box; background:#fff; border:3px solid var(--ink); border-radius:16px; box-shadow:10px 10px 0 var(--line); overflow:hidden; }
+  .card h3 { position:absolute; left:22px; top:14px; margin:0; font-size:17px; color:var(--sub); font-weight:700; }
+  svg { position:absolute; left:0; top:0; }
+  svg text { font-family:"Noto Sans JP","Yu Gothic UI",sans-serif; }
+  .ticket { position:absolute; right:18px; top:56px; width:252px; font-size:15px; }
+  .ticket div { padding:7px 0; border-bottom:1px dashed var(--line); line-height:1.4; }
+  .ticket b { display:block; font-size:12px; color:var(--sub); }
+  .ticket .w { color:#b3261e; font-weight:700; border:0; font-size:13px; background:#fdecea; border-radius:8px; padding:6px 8px; margin-top:8px; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="word">kami<span class="m">gata</span></div>
+    <div class="kana"><b>髪型</b>のオーダー票　1 枚の HTML・通信なし</div>
+    <div class="tag">「こんな感じ」を、<br>線と数字で伝える。</div>
+    <div class="sub">写真の上で、長さ・前髪・段の線を動かすだけ。<br>写真は端末の外に出さず、似合うかどうかの合成もしない。</div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="n">5/5</div><div class="l">代役テストのケース<br>言葉どおりの票が出た</div></div>
+    <div class="stat"><div class="n">0.24cm</div><div class="l">目印を押し直したときの<br>最大のずれ（±3px）</div></div>
+    <div class="stat"><div class="n">0 件</div><div class="l">外への通信<br>CSP で止めている</div></div>
+  </div>
+  <div class="card">
+    <h3>オーダー票（絵の人物・写真は入らない）</h3>
+    <svg width="500" height="520" viewBox="0 0 500 520">
+      <g transform="translate(10,40) scale(0.4)">
+        <!-- 後ろの髪（長さの線まで） -->
+        <path d="M168 300 C160 40 440 40 432 300 L475 642 Q475 660 455 660 L145 660 Q125 660 125 642 Z" fill="#5b4636"/>
+        <path d="M264 420 L264 520 L336 520 L336 420 Z" fill="#efd9c4"/>
+        <path d="M264 508 Q170 512 132 560 L100 1050 L500 1050 L468 560 Q430 512 336 508 Z" fill="#d9d2c6" stroke="#24201c" stroke-width="3"/>
+        <path d="M172 380 L150 660 L222 660 L240 430 Z M428 380 L450 660 L378 660 L360 430 Z" fill="#5b4636"/>
+        <ellipse cx="300" cy="285" rx="122" ry="155" fill="#f4e1cf" stroke="#24201c" stroke-width="3"/>
+        <path d="M240 202 Q258 192 278 200 M322 200 Q342 192 360 202" stroke="#3a2e25" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="259" cy="250" r="6" fill="#3a2e25"/><circle cx="341" cy="250" r="6" fill="#3a2e25"/>
+        <path d="M282 375 Q300 387 318 375" stroke="#3a2e25" stroke-width="3" fill="none"/>
+        <path d="M176 250 C170 70 430 70 424 250 L416 180 L184 180 Z" fill="#5b4636"/>
+        <!-- 線 -->
+        <line x1="0" y1="180" x2="520" y2="180" stroke="#1f6fb2" stroke-width="6"/>
+        <line x1="0" y1="540" x2="520" y2="540" stroke="#8a2be2" stroke-width="6" stroke-dasharray="22 16"/>
+        <line x1="0" y1="660" x2="520" y2="660" stroke="#c8501e" stroke-width="7"/>
+        <g font-size="34" font-weight="700">
+          <text x="10" y="168" fill="#1f6fb2">前髪</text>
+          <text x="10" y="528" fill="#8a2be2">切らない線</text>
+          <text x="10" y="705" fill="#c8501e">長さ</text>
+        </g>
+      </g>
+    </svg>
+    <div class="ticket">
+      <div><b>長さ</b>鎖骨下 2cm（セミロング）</div>
+      <div><b>切らない線</b>肩ちょうど（これより短くしない）</div>
+      <div><b>前髪</b>眉上 1cm・ぱっつん</div>
+      <div><b>段</b>段なし（ワンレングス）</div>
+      <div><b>こうしたい理由</b>朝に結びたい</div>
+      <div class="w">cm は写真からの目安。鏡の前で、線を指で示して確かめる。</div>
+    </div>
+  </div>
+</body>
+</html>
